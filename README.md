@@ -10,8 +10,7 @@ The project follows an end-to-end data engineering workflow using Python, Postgr
 
 **Project Type:** Individual Data Engineering Project  
 **Project Duration:** 6 Weeks (Planned)  
-**Project Status:** Architecture and planning phase  
-**Repository:** Linkific Internship – Day 22
+**Project Status:** Architecture and planning phase
 
 ---
 
